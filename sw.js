@@ -1,5 +1,5 @@
 /* Service worker: guarda o app para uso offline. Troque VERSAO ao atualizar arquivos. */
-const VERSAO = 'geoestudo-v1';
+const VERSAO = 'geoestudo-v2';
 const ARQUIVOS = [
  "./",
  "index.html",
@@ -8,6 +8,8 @@ const ARQUIVOS = [
  "content-caracterizacao.js",
  "content-fluxo.js",
  "content-rochas.js",
+ "content-fundacoes-rasas.js",
+ "content-fundacoes-profundas.js",
  "manifest.webmanifest",
  "vendor/katex.min.js",
  "vendor/katex.min.css",
